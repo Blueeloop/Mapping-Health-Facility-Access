@@ -73,6 +73,10 @@ Read the [access memo](reports/memo.md) for the full interpretation.
 
 LGA-level density shows wider variation than the state map.
 
+The scatterplot separates population size from mapped facility density.
+
+![LGA population versus facility density](reports/figures/lga_access_scatter.png)
+
 ![Lowest-density LGAs](reports/figures/lga_bottom10.png)
 
 The lowest-density LGAs are concentrated in areas with high population relative to mapped facility counts.
@@ -139,6 +143,7 @@ Mapping-Health-Facility-Access/
 │       ├── lga_facilities_per_10k.png
 │       ├── lga_bottom10.png
 │       ├── lga_top10.png
+│       ├── lga_access_scatter.png
 │       └── state_population_per_facility.png
 └── notes/
     └── data_notes.md
