@@ -19,13 +19,14 @@ The dataset includes operational health facility points, but it is a non-exhaust
 - Dataset: geoBoundaries Nigeria ADM2.
 - Publisher: geoBoundaries, William & Mary geoLab.
 - Page: https://data.humdata.org/dataset/geoboundaries-admin-boundaries-for-nigeria
-- File: `nigeria_adm2.geojson`.
-- Coverage: 774 Local Government Areas.
+- LGA file: `nigeria_adm2.geojson`.
+- State file: `nigeria_adm1.geojson`.
+- Coverage: 774 Local Government Areas and 36 states plus the FCT.
 - Boundary source: GRID3.
 - Year represented: 2022.
 - License: CC BY 4.0.
 
-ADM2 boundaries are used as the LGA level. State boundaries are derived by dissolving the LGA layer on state name.
+ADM2 boundaries are used as the LGA level. The ADM2 file has no parent-state column, so LGAs are assigned to states by a spatial join with the ADM1 layer.
 
 ### Population
 

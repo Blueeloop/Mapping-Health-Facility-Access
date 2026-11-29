@@ -1,0 +1,16 @@
+facility_level,functional,facility_count
+Primary,Unknown,29183
+Primary,Functional,18752
+Secondary,Functional,4854
+,,4508
+Secondary,Unknown,438
+Tertiary,Functional,387
+Primary,Not-Functional,209
+Unknown,Functional,90
+,Functional,51
+Secondary,Not-Functional,26
+Unknown,Not-Functional,15
+Tertiary,Unknown,10
+,Unknown,2
+Primary,Partially Functional,2
+Unknown,Unknown,2

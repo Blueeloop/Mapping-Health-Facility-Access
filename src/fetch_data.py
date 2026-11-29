@@ -17,8 +17,12 @@ SOURCES = {
         "grid3-nga-health-facilities-v4.0-data-release-notes.pdf"
     ),
     "nigeria_adm2.geojson": (
-        "https://raw.githubusercontent.com/wmgeolab/geoBoundaries/9469f09/"
+        "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/"
         "releaseData/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2.geojson"
+    ),
+    "nigeria_adm1.geojson": (
+        "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/"
+        "releaseData/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1.geojson"
     ),
     "nga_pop_2024_cn_1km.tif": (
         "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/"
