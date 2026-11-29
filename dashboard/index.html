@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapping Health Facility Access</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="dashboard">
+  <header class="hero">
+    <div>
+      <div class="eyebrow">Health facility access monitor</div>
+      <h1>Mapping Health Facility Access</h1>
+      <p>Where mapped health facility supply is thin relative to population</p>
+    </div>
+    <div class="period">
+      <span>Facilities</span>
+      <strong>GRID3 v4.0</strong>
+      <span style="margin-top:8px">Population: WorldPop 2024</span>
+    </div>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi">
+      <div class="label">Mapped facilities</div>
+      <div class="value">58.5k</div>
+      <span class="meta">With usable coordinates</span>
+      <span class="meta">24.1k recorded functional</span>
+    </div>
+    <div class="kpi">
+      <div class="label">National density</div>
+      <div class="value">2.54</div>
+      <span class="meta">Mapped facilities per 10,000</span>
+    </div>
+    <div class="kpi">
+      <div class="label">Modelled population</div>
+      <div class="value">230.2m</div>
+      <span class="meta">WorldPop 2024, 1 km</span>
+    </div>
+    <div class="kpi">
+      <div class="label">LGAs ranked</div>
+      <div class="value">757</div>
+      <span class="meta">At least 50,000 residents</span>
+    </div>
+  </section>
+
+  <section class="panel summary">
+    <h2>Access read</h2>
+    <p>Among 757 LGAs with at least 50,000 residents, mapped facility density ranges from 0.35 per 10,000 in Gubio to 8.89 in Obi. At state level, Rivers is lowest at 1.21, while Taraba is highest at 5.15. These are mapped facilities, not verified service capacity.</p>
+    <div class="callout">Interpretation is descriptive. GRID3 is non-exhaustive and the functional field is incomplete, so these values measure mapped facility density, not confirmed service availability.</div>
+  </section>
+
+  <div class="main-grid">
+    <section class="panel primary">
+      <h2>State-level facility density</h2>
+      <p class="kicker">Mapped facilities per 10,000 people</p>
+      <div class="chart"><img src="state_facilities_per_10k.png" alt="State facility density map"></div>
+    </section>
+
+    <section class="panel">
+      <h2>State extremes</h2>
+      <p class="kicker">Lowest and highest state values</p>
+      <table>
+        <thead><tr><th>Group</th><th>State</th><th class="num">Per 10k</th></tr></thead>
+        <tbody><tr><td>Lowest</td><td>Rivers</td><td class='num'>1.21</td></tr><tr><td>Lowest</td><td>Kano</td><td class='num'>1.23</td></tr><tr><td>Lowest</td><td>Borno</td><td class='num'>1.23</td></tr><tr><td>Lowest</td><td>Abuja Federal Capital Territory</td><td class='num'>1.44</td></tr><tr><td>Lowest</td><td>Jigawa</td><td class='num'>1.59</td></tr><tr><td>Highest</td><td>Taraba</td><td class='num'>5.15</td></tr><tr><td>Highest</td><td>Cross River</td><td class='num'>4.18</td></tr><tr><td>Highest</td><td>Benue</td><td class='num'>4.14</td></tr><tr><td>Highest</td><td>Ebonyi</td><td class='num'>4.12</td></tr><tr><td>Highest</td><td>Niger</td><td class='num'>4.00</td></tr></tbody>
+      </table>
+    </section>
+  </div>
+
+  <div class="chart-grid">
+    <section class="panel">
+      <h2>LGA-level facility density</h2>
+      <p class="kicker">Mapped facilities per 10,000 people</p>
+      <div class="chart"><img src="lga_facilities_per_10k.png" alt="LGA facility density map"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Lowest-density LGAs</h2>
+      <p class="kicker">Bottom 10 by mapped facilities per 10,000</p>
+      <div class="chart"><img src="lga_bottom10.png" alt="Bottom ten LGAs"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Highest-density LGAs</h2>
+      <p class="kicker">Top 10 by mapped facilities per 10,000</p>
+      <div class="chart"><img src="lga_top10.png" alt="Top ten LGAs"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Population per facility</h2>
+      <p class="kicker">States with the highest people per mapped facility</p>
+      <div class="chart"><img src="state_population_per_facility.png" alt="Population per facility by state"></div>
+    </section>
+  </div>
+
+  <section class="panel" style="margin-top:18px">
+    <h2>Top and bottom 10 LGAs</h2>
+    <p class="kicker">Ranked among LGAs with at least 50,000 residents</p>
+    <table class="wide">
+      <thead><tr><th>Group</th><th>LGA</th><th>State</th><th class="num">Per 10k</th></tr></thead>
+      <tbody><tr><td>bottom 10 facilities per 10k</td><td>Gubio</td><td>Borno</td><td class='num'>0.35</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Mobbar</td><td>Borno</td><td class='num'>0.36</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Obio/Akpor</td><td>Rivers</td><td class='num'>0.43</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Jere</td><td>Borno</td><td class='num'>0.45</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Kumbotso</td><td>Kano</td><td class='num'>0.48</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Gwale</td><td>Kano</td><td class='num'>0.49</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Igabi</td><td>Kaduna</td><td class='num'>0.56</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Eleme</td><td>Rivers</td><td class='num'>0.57</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Maiduguri</td><td>Borno</td><td class='num'>0.66</td></tr><tr><td>bottom 10 facilities per 10k</td><td>Guzamala</td><td>Borno</td><td class='num'>0.67</td></tr><tr><td>top 10 facilities per 10k</td><td>Aba North</td><td>Abia</td><td class='num'>16.41</td></tr><tr><td>top 10 facilities per 10k</td><td>Ibadan North East</td><td>Oyo</td><td class='num'>13.71</td></tr><tr><td>top 10 facilities per 10k</td><td>Edati</td><td>Niger</td><td class='num'>13.38</td></tr><tr><td>top 10 facilities per 10k</td><td>Apa</td><td>Benue</td><td class='num'>13.11</td></tr><tr><td>top 10 facilities per 10k</td><td>Agatu</td><td>Benue</td><td class='num'>12.30</td></tr><tr><td>top 10 facilities per 10k</td><td>Gbako</td><td>Niger</td><td class='num'>11.52</td></tr><tr><td>top 10 facilities per 10k</td><td>Ussa</td><td>Taraba</td><td class='num'>11.04</td></tr><tr><td>top 10 facilities per 10k</td><td>Ola Oluwa</td><td>Osun</td><td class='num'>10.14</td></tr><tr><td>top 10 facilities per 10k</td><td>Atakunmosa East</td><td>Osun</td><td class='num'>9.01</td></tr><tr><td>top 10 facilities per 10k</td><td>Obi</td><td>Benue</td><td class='num'>8.89</td></tr><tr><td>top 10 population per facility</td><td>Gubio</td><td>Borno</td><td class='num'>0.35</td></tr><tr><td>top 10 population per facility</td><td>Mobbar</td><td>Borno</td><td class='num'>0.36</td></tr><tr><td>top 10 population per facility</td><td>Obio/Akpor</td><td>Rivers</td><td class='num'>0.43</td></tr><tr><td>top 10 population per facility</td><td>Jere</td><td>Borno</td><td class='num'>0.45</td></tr><tr><td>top 10 population per facility</td><td>Kumbotso</td><td>Kano</td><td class='num'>0.48</td></tr><tr><td>top 10 population per facility</td><td>Gwale</td><td>Kano</td><td class='num'>0.49</td></tr><tr><td>top 10 population per facility</td><td>Igabi</td><td>Kaduna</td><td class='num'>0.56</td></tr><tr><td>top 10 population per facility</td><td>Eleme</td><td>Rivers</td><td class='num'>0.57</td></tr><tr><td>top 10 population per facility</td><td>Maiduguri</td><td>Borno</td><td class='num'>0.66</td></tr><tr><td>top 10 population per facility</td><td>Guzamala</td><td>Borno</td><td class='num'>0.67</td></tr></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <span>Sources: GRID3 NGA Health Facilities v4.0; geoBoundaries Nigeria ADM1/ADM2; WorldPop 2024.</span>
+    <span>Mapped supply relative to modelled population, not verified access.</span>
+  </footer>
+</div>
+</body>
+</html>
