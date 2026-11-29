@@ -6,7 +6,7 @@ This project maps where mapped health facility supply is thin relative to popula
 
 The dashboard brings the main signals into one view: state and LGA facility density, population per facility, and the top/bottom 10 LGAs.
 
-[Open the dashboard](dashboard/index.html)
+[Open the live dashboard](https://blueeloop.github.io/Mapping-Health-Facility-Access/)
 
 ![State facility density](reports/figures/state_facilities_per_10k.png)
 
