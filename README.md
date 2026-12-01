@@ -179,3 +179,15 @@ py -3 src/build_dashboard.py
 - [WorldPop Nigeria Population Counts 2015-2030](https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-nga)
 
 Source definitions and handling rules are documented in the [data notes](notes/data_notes.md).
+
+## Processed data dictionary
+
+All processed files are in `data/processed/`.
+
+- `lga_access.csv` (774 rows): one row per LGA, keyed by `lga` and `state`. Metrics are `population_2024`, `facilities_all`, `facilities_functional`, `facilities_per_10k_all`, `facilities_per_10k_functional`, `population_per_facility_all` and `population_per_facility_functional`.
+- `state_access.csv` (37 rows): the same metrics aggregated to state level, plus `lga_count`.
+- `facility_summary.csv` (15 rows): raw GRID3 counts by `facility_level` and `functional`.
+- `lga_extremes.csv` (30 rows): the top and bottom 10 LGAs, with `rank_group` set to `bottom_10_facilities_per_10k` or `top_10_facilities_per_10k`.
+- `lga_access.geojson`: the geometry-enabled copy of `lga_access.csv` used for the LGA choropleth.
+
+Fields ending in `_functional` depend on the incomplete functional-status field in the source data. Read them with the caveat in `notes/data_notes.md`.
